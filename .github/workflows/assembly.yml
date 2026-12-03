@@ -117,8 +117,4 @@ jobs:
           grep "Cargo Bed" build/truck.txt
           grep "truck" build/spare_parts_truck.txt
           echo "Truck tests passed!"
-      
-        with:
-          name: truck-files
-          path: build/
-          retention-days: 1
+
