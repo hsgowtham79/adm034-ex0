@@ -101,6 +101,11 @@ jobs:
 
       - name: Upload truck artifact
         uses: actions/upload-artifact@v6
+        with:
+          name: truck-files
+          path: build/
+          retention-days: 1
+
   test_truck:
     needs: build_truck
     runs-on: ubuntu-latest
@@ -114,6 +119,10 @@ jobs:
       - name: Test truck
         run: |
           test -f build/truck.txt
+          grep "Cargo Bed" build/truck.txt
+          grep "truck" build/spare_parts_truck.txt
+          echo "Truck tests passed!"
+
           grep "Cargo Bed" build/truck.txt
           grep "truck" build/spare_parts_truck.txt
           echo "Truck tests passed!"
