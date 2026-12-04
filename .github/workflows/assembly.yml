@@ -54,7 +54,7 @@ jobs:
           name: motorbike-files
           path: |
             build/motorbike.txt
-            build/invoice_motorbike.txt
+            build/spare_parts_motorbike.txt
           retention-days: 1
 
   test_car:
