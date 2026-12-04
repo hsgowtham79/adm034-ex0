@@ -137,7 +137,7 @@ jobs:
           grep "truck" build/spare_parts_truck.txt
           echo "Truck tests passed!"
           
- test_all:
+  test_all:
     needs: [build_car, build_motorbike, build_truck]
     runs-on: ubuntu-latest
     steps:
